@@ -7,6 +7,17 @@ logs/
 .env*
 !.env.example
 
+# wrangler
+.wrangler/
+.dev.vars*
+!.dev.vars.example
+
+# sst
+.sst/
+
+# pulumi
+Pulumi.*.yaml
+
 # cdk
 cdk.out/
 # Context lookups are cached per AWS account; examples run in the reader's own.
